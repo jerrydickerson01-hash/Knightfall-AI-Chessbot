@@ -1,0 +1,31 @@
+KNIGHTFALL — MATERIAL UPDATE
+Extract the entire ZIP into a new folder. Close any older launcher and open
+START_KNIGHTFALL.bat. The header should read Groq Edition 8 · Material ✓.
+The working Groq transport, model, tokenizer, commands, existing planning
+tools and opening choices are unchanged. No fine-tuning is required.
+
+Normal engine play:
+- Material is anchored to pawn-unit values P=1, N=3.2, B=3.3, R=5, Q=9,
+  combined with the existing learned linear piece-count weights.
+- Material receives a 2.4 multiplier. The learned nonlinear, phase-specific
+  positional component is retained with smooth saturation, preventing a large
+  aggregate of positional features from overwhelming material.
+- A small root capture/recapture tie-break favors immediate gains; legal
+  replies are still searched. Mate retains priority.
+- Depth 1 now uses up to three extra capture plies (plus limited check
+  evasions), within the existing clock budget. Short clock fallback retains
+  completed candidates and checks immediate countercaptures.
+- Active tactical/positional instructions, formations, custom weight styles,
+  and requested game outcomes use the previous evaluator and objective
+  priorities so the new normal-play policy does not weaken compliance.
+  Depth, speed and opening selection alone do not disable the material policy.
+- Book sequences (including randomized openings and requested gambits)
+  still work as before; these predefined moves do not use engine evaluation.
+- The custom position editor is under Settings > Custom position & planning.
+  See PLANNING_UPDATE.txt for the editor and multi-move search.
+
+Verification: tests/test_material.js exercises free material and poisoned
+captures at depths 1, 2, and 4, checkmate and instruction isolation.
+tests/test_semantics.js and tests/test_drawer.js also pass, and
+tests/test_bridge.py passes with mock API responses. No live API call or
+rating benchmark was performed. Search still has finite depth and time.

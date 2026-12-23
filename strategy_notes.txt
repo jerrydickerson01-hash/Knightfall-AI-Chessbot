@@ -1,0 +1,13 @@
+Development: activate minor pieces, contest central squares, connect rooks and secure the king. Avoid repeated moves without a concrete reason. User-requested unusual formations can override normal development preferences.
+
+Prophylaxis: identify opponent threats and restrict their useful moves. A blockade places a piece in front of an enemy pawn to prevent its advance. Knights can be effective blockaders.
+
+Pawn structure: isolated pawns lack friendly pawns on adjacent files; passed pawns have no opposing pawn ahead on their file or adjacent files. Pawn chains can be attacked at their base. Open files favor rook activity.
+
+Attacking coordination: concentrate forces near the target, open lines toward the enemy king, and use threats with supporting pieces. A battery aligns compatible sliding pieces; Alekhine's gun places two rooks ahead of a queen on a file.
+
+Endgame: king activity increases when mating threats diminish. Passed pawns, opposition, rook activity and promotion threats matter. Do not confuse an ordinary strategic recommendation with an explicit user constraint.
+
+Space and mobility: control useful squares and preserve options. A piece can control a square without occupying it. Piece-specific attacks and defenses must respect legal movement geometry.
+
+Distance and formations: interpret separation as geometry rather than material value. For all selected pieces, optimize the worst-positioned member when the request demands every member satisfy the relation. Avoid improving a goal by losing its subject pieces.

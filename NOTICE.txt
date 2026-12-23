@@ -1,0 +1,4 @@
+Frozen text model and tokenizer from sentence-transformers/all-MiniLM-L6-v2, Apache 2.0
+https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
+Files tokenizer.json and onnx/model_quint8_avx2.onnx unchanged.
+Knightfall projection.npz is a separately trained classifier. Its scores are suggestions only.
